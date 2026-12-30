@@ -10,7 +10,7 @@ each one gives for DCP projects.
 | Property | Property ID, land description, gross developable area (ha) |
 | Transport | Land to be acquired for intersections (IN01, IN02, IN03, IN04, RD02); land to be acquired for roads (RD01, RD02, RD04) |
 | Community and education | Community facility (CI01) |
-| Open space | Unencumbered open space (OS01), encumbered open space (OS02) |
+| Open space | Unencumbered open space (OS01, OS02); encumbered open space (a column with no project ID, between OS02 and DR01) |
 | Drainage | Land to be acquired for drainage (DR01 to DR10) |
 | Result | Net developable area (ha), NDA as a % of the property |
 
@@ -18,6 +18,11 @@ Two points to note:
 - **RD02 appears under both intersections and roads.** Read the group heading, not only the ID.
 - The open space columns are part of the land budget. They are **not** DCP projects: open space is secured through
   Clause 53.01 (DCP p. 16).
+- **OS01 and OS02 are both unencumbered open space.** Together they make up Table 2's *Open Space land (Clause 53.01)*,
+  1.9017 ha.
+- **Encumbered open space has its own narrow column with no project ID**, between OS02 and DR01. Its heading is printed
+  sideways. Its total, 0.0315 ha, is Table 2's *Land required for encumbered open space*. A value in this column is
+  easy to read as OS02 or DR01.
 
 ## The trap: empty cells
 
